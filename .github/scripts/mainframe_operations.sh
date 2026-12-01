@@ -11,6 +11,8 @@ java -version
 ZOWE_USERNAME="Z81929"    # Replace with the actual username
 
 # Change to the cobolcheck directory
+echo "Here we are $(pwd)"
+ls -al
 cd cobolcheck
 echo "Changed to $(pwd)"
 ls -al
